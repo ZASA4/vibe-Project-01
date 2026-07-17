@@ -1,3 +1,4 @@
+import { useState } from 'react'
 import { Award } from 'lucide-react'
 
 import { FadeIn } from '@/components/fade-in'
@@ -15,12 +16,17 @@ import {
 import { certificates, type Certificate } from '@/data/portfolio'
 
 function CertificatePreview({ certificate }: { certificate: Certificate }) {
-  if (certificate.imageUrl) {
+  const [imageFailed, setImageFailed] = useState(false)
+
+  if (certificate.imageUrl && !imageFailed) {
     return (
       <AspectRatio ratio={4 / 3} className="rounded-lg bg-muted">
         <img
           src={certificate.imageUrl}
           alt={certificate.title}
+          loading="lazy"
+          decoding="async"
+          onError={() => setImageFailed(true)}
           className="size-full rounded-lg object-cover"
         />
       </AspectRatio>

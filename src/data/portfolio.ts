@@ -86,6 +86,8 @@ export const certificates: Certificate[] = [
     date: 'June 2026',
     description:
       'Comprehensive IT support, networking, and system administration.',
+    imageUrl:
+      'https://coursera-certificate-images.s3.amazonaws.com/E248YB7JC528',
   },
   {
     id: 'dl-pytorch-ibm',
@@ -93,6 +95,8 @@ export const certificates: Certificate[] = [
     issuer: 'IBM',
     date: 'June 2026',
     description: 'Neural networks and deep learning models using PyTorch.',
+    imageUrl:
+      'https://coursera-certificate-images.s3.amazonaws.com/CKYET7XPEOT7',
   },
   {
     id: 'intro-neural-pytorch',
@@ -100,6 +104,8 @@ export const certificates: Certificate[] = [
     issuer: 'IBM',
     date: 'June 2026',
     description: 'Fundamentals of neural network architectures.',
+    imageUrl:
+      'https://coursera-certificate-images.s3.amazonaws.com/Q3UGLJMGFN87',
   },
   {
     id: 'ai-job-search',
@@ -107,6 +113,8 @@ export const certificates: Certificate[] = [
     issuer: 'Google',
     date: 'June 2026',
     description: 'Optimizing professional career paths using AI tools.',
+    imageUrl:
+      'https://coursera-certificate-images.s3.amazonaws.com/WTV7BU61N51D',
   },
   {
     id: 'it-security',
@@ -114,6 +122,8 @@ export const certificates: Certificate[] = [
     issuer: 'Google',
     date: 'June 2026',
     description: 'Securing infrastructure and defending against threats.',
+    imageUrl:
+      'https://coursera-certificate-images.s3.amazonaws.com/MCMV4PADDDOP',
   },
   {
     id: 'sys-admin',
@@ -121,6 +131,8 @@ export const certificates: Certificate[] = [
     issuer: 'Google',
     date: 'June 2026',
     description: 'Managing IT infrastructure and cloud services.',
+    imageUrl:
+      'https://coursera-certificate-images.s3.amazonaws.com/DAYU1QX9JLXD',
   },
   {
     id: 'os-power-user',
@@ -128,6 +140,8 @@ export const certificates: Certificate[] = [
     issuer: 'Google',
     date: 'June 2026',
     description: 'Advanced OS mastery and performance optimization.',
+    imageUrl:
+      'https://coursera-certificate-images.s3.amazonaws.com/JXOEEA1RW0YZ',
   },
   {
     id: 'networking',
@@ -135,6 +149,8 @@ export const certificates: Certificate[] = [
     issuer: 'Google',
     date: 'June 2026',
     description: 'Core networking protocols and architecture.',
+    imageUrl:
+      'https://coursera-certificate-images.s3.amazonaws.com/DGTW2RH7CKGS',
   },
   {
     id: 'tech-support',
@@ -142,6 +158,8 @@ export const certificates: Certificate[] = [
     issuer: 'Google',
     date: 'June 2026',
     description: 'Core concepts in technical troubleshooting.',
+    imageUrl:
+      'https://coursera-certificate-images.s3.amazonaws.com/SA8I6P3JT0SP',
   },
   {
     id: 'foundations-ai',
@@ -149,6 +167,8 @@ export const certificates: Certificate[] = [
     issuer: 'Microsoft',
     date: 'April 2026',
     description: 'Core principles of modern AI and ML systems.',
+    imageUrl:
+      'https://coursera-certificate-images.s3.amazonaws.com/VN9PBR2CB8NO',
   },
   {
     id: 'gen-ai-apps',
@@ -156,6 +176,8 @@ export const certificates: Certificate[] = [
     issuer: 'IBM',
     date: 'April 2026',
     description: 'Building applications with Generative AI models.',
+    imageUrl:
+      'https://coursera-certificate-images.s3.amazonaws.com/I4VEIVLDG49G',
   },
   {
     id: 'python-os',
@@ -163,6 +185,8 @@ export const certificates: Certificate[] = [
     issuer: 'Google',
     date: 'April 2026',
     description: 'Automating OS tasks with Python scripts.',
+    imageUrl:
+      'https://coursera-certificate-images.s3.amazonaws.com/O4O9IPU7UK45',
   },
   {
     id: 'cpp-oop',
@@ -170,6 +194,8 @@ export const certificates: Certificate[] = [
     issuer: 'University of London',
     date: 'April 2026',
     description: 'Advanced software design using C++.',
+    imageUrl:
+      'https://coursera-certificate-images.s3.amazonaws.com/LMV29SH78IN1',
   },
   {
     id: 'python-crash',
@@ -177,6 +203,8 @@ export const certificates: Certificate[] = [
     issuer: 'Google',
     date: 'April 2026',
     description: 'Fundamental Python programming for automation.',
+    imageUrl:
+      'https://coursera-certificate-images.s3.amazonaws.com/PNESNF03G7FY',
   },
   {
     id: 'keras-tensorflow',
@@ -185,6 +213,8 @@ export const certificates: Certificate[] = [
     date: 'April 2026',
     description:
       'Deploying neural networks with industry-standard frameworks.',
+    imageUrl:
+      'https://coursera-certificate-images.s3.amazonaws.com/1BDQLQ9KDGKK',
   },
   {
     id: 'intro-keras',
@@ -192,6 +222,8 @@ export const certificates: Certificate[] = [
     issuer: 'IBM',
     date: 'April 2026',
     description: 'Building and training models in Keras.',
+    imageUrl:
+      'https://coursera-certificate-images.s3.amazonaws.com/3JXIBDQNKDYE',
   },
   {
     id: 'ml-python',
@@ -199,6 +231,8 @@ export const certificates: Certificate[] = [
     issuer: 'IBM',
     date: 'April 2026',
     description: 'Supervised and unsupervised learning techniques.',
+    imageUrl:
+      'https://coursera-certificate-images.s3.amazonaws.com/BFPZBWL9I4CQ',
   },
   {
     id: 'stats-data',
@@ -206,6 +240,8 @@ export const certificates: Certificate[] = [
     issuer: 'University of Pennsylvania',
     date: 'April 2026',
     description: 'Mathematical foundations for data-driven decisions.',
+    imageUrl:
+      'https://coursera-certificate-images.s3.amazonaws.com/1SK9U9HO69ZJ',
   },
   {
     id: 'ai-essentials',
@@ -213,6 +249,8 @@ export const certificates: Certificate[] = [
     issuer: 'University of Pennsylvania',
     date: 'April 2026',
     description: 'Strategic overview of AI technologies.',
+    imageUrl:
+      'https://coursera-certificate-images.s3.amazonaws.com/3ATUMQBWCY5E',
   },
 ]
 
