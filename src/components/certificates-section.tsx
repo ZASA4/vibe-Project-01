@@ -73,7 +73,7 @@ export function CertificatesSection() {
                   </Badge>
                 </CardContent>
               </DialogTrigger>
-              <DialogContent>
+              <DialogContent className="max-h-[85vh] overflow-y-auto sm:max-w-lg">
                 <CertificatePreview certificate={certificate} />
                 <DialogHeader>
                   <DialogTitle>{certificate.title}</DialogTitle>
@@ -84,6 +84,24 @@ export function CertificatesSection() {
                 <p className="text-sm text-muted-foreground">
                   {certificate.description}
                 </p>
+                <div>
+                  <h4 className="text-xs font-semibold tracking-wide text-muted-foreground uppercase">
+                    Core Competencies Gained
+                  </h4>
+                  <ul className="mt-2 list-disc space-y-1 pl-4 text-sm text-muted-foreground">
+                    {certificate.competencies.map((competency) => (
+                      <li key={competency}>{competency}</li>
+                    ))}
+                  </ul>
+                </div>
+                <div>
+                  <h4 className="text-xs font-semibold tracking-wide text-muted-foreground uppercase">
+                    Engineering Application
+                  </h4>
+                  <p className="mt-2 text-sm text-muted-foreground">
+                    {certificate.application}
+                  </p>
+                </div>
               </DialogContent>
             </Dialog>
           </FadeIn>
