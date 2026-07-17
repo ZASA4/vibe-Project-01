@@ -4,8 +4,8 @@ import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card'
 import { projects, type Project } from '@/data/portfolio'
 
 const statusLabel: Record<Project['status'], string> = {
-  'in-progress': 'In Progress',
-  planned: 'Planned',
+  live: 'Live',
+  'coming-soon': 'Coming Soon',
 }
 
 function ProjectCard({ project }: { project: Project }) {
@@ -15,9 +15,7 @@ function ProjectCard({ project }: { project: Project }) {
         <project.icon className="mb-2 size-6 text-foreground" />
         <CardTitle className="flex items-center justify-between gap-2">
           {project.name}
-          <Badge
-            variant={project.status === 'in-progress' ? 'default' : 'outline'}
-          >
+          <Badge variant={project.status === 'live' ? 'default' : 'outline'}>
             {statusLabel[project.status]}
           </Badge>
         </CardTitle>

@@ -16,9 +16,9 @@ export function SkillsSection() {
           Skills
         </h2>
       </FadeIn>
-      <div className="grid gap-4 sm:grid-cols-3">
+      <div className="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-4">
         {skills.map((skill, i) => (
-          <FadeIn key={skill.name} delay={i * 0.08}>
+          <FadeIn key={skill.name} delay={(i % 4) * 0.08}>
             <Card>
               <CardHeader>
                 <skill.icon className="mb-2 size-6 text-foreground" />

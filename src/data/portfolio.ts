@@ -1,12 +1,16 @@
 import type { LucideIcon } from 'lucide-react'
 import {
   Bot,
+  BrainCircuit,
   Briefcase,
+  Cloud,
   Code2,
   Cpu,
   Database,
   FileText,
+  Headset,
   LayoutGrid,
+  Sparkles,
 } from 'lucide-react'
 
 export interface Profile {
@@ -34,7 +38,7 @@ export interface Certificate {
   credentialUrl?: string
 }
 
-export type ProjectStatus = 'in-progress' | 'planned'
+export type ProjectStatus = 'live' | 'coming-soon'
 
 export interface Project {
   id: string
@@ -59,7 +63,6 @@ export const profile: Profile = {
   ],
 }
 
-// Placeholder — Python, C++, SQL as specified.
 export const skills: Skill[] = [
   {
     name: 'Python',
@@ -75,6 +78,26 @@ export const skills: Skill[] = [
     name: 'SQL',
     icon: Database,
     description: 'Relational database design and querying.',
+  },
+  {
+    name: 'Cloud Computing',
+    icon: Cloud,
+    description: 'Cloud infrastructure, deployment, and IT services management.',
+  },
+  {
+    name: 'IT Support',
+    icon: Headset,
+    description: 'Technical troubleshooting, networking, and system administration.',
+  },
+  {
+    name: 'Machine Learning',
+    icon: BrainCircuit,
+    description: 'Neural networks and model training with PyTorch, Keras, and TensorFlow.',
+  },
+  {
+    name: 'Generative AI',
+    icon: Sparkles,
+    description: 'Building and integrating applications powered by generative AI models.',
   },
 ]
 
@@ -254,41 +277,40 @@ export const certificates: Certificate[] = [
   },
 ]
 
-// The 5 modular tools in the AI-Powered Career Automation Suite.
 export const projects: Project[] = [
   {
     id: 'portfolio-ui',
-    name: 'Portfolio UI',
-    description: 'This site — the professional profile and showcase you are looking at now.',
-    status: 'in-progress',
+    name: 'AI-Powered Career Automation Suite',
+    description: 'This site — the professional profile and showcase for the suite, deployed and live.',
+    status: 'live',
     icon: LayoutGrid,
   },
   {
     id: 'cv-optimizer',
     name: 'CV Optimizer',
     description: 'Analyzes and rewrites resumes to match target roles.',
-    status: 'planned',
+    status: 'coming-soon',
     icon: FileText,
   },
   {
     id: 'job-scraper',
     name: 'Job Scraper',
     description: 'Aggregates and filters relevant job postings automatically.',
-    status: 'planned',
+    status: 'coming-soon',
     icon: Briefcase,
   },
   {
     id: 'cover-letter-gen',
     name: 'Cover Letter Gen',
     description: 'Generates tailored cover letters for each application.',
-    status: 'planned',
+    status: 'coming-soon',
     icon: FileText,
   },
   {
     id: 'ai-agent',
     name: 'AI Agent',
     description: 'The orchestrator that ties every tool in the suite together.',
-    status: 'planned',
+    status: 'coming-soon',
     icon: Bot,
   },
 ]
